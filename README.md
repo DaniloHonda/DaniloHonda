@@ -1,6 +1,14 @@
-<h1 align="center">Danilo Honda</h1>
+<h1 align="center">Hi there! 👋 I'm Danilo Yui Honda</h1>
 
-<p align="center">Data analyst · BI, data pipelines and applied AI · São Paulo, Brazil</p>
+<p align="center">
+  <a href="https://github.com/DaniloHonda">
+    <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3500&color=F7B93E&center=true&vCenter=true&width=620&lines=Data+Analyst+%40+XP+Inc.;BI+%26+Custom+Power+BI+Visuals+Engineer;GenAI+%26+Multi-Agent+Systems+Builder;Computer+Vision+%26+Medical+AI+Research;CS+Senior+%40+Mackenzie+(Dec+2026)" alt="Data Analyst @ XP Inc. · BI & Custom Power BI Visuals · GenAI & Multi-Agent Systems · Computer Vision & Medical AI · CS Senior @ Mackenzie" />
+  </a>
+</p>
+
+<p align="center">
+  Data Analyst focused on turning complex operational data into executive decisions, scalable <b>Databricks/PySpark</b> pipelines, custom <b>Power BI (TypeScript)</b> visuals, and <b>Generative AI / Multi-Agent</b> workflows.
+</p>
 
 <p align="center">
   <a href="https://danilohonda.github.io/portifolio/">
@@ -15,8 +23,6 @@
 </p>
 
 ---
-
-I work in People Analytics at **XP Inc.**, building the dashboards, pipelines and automations the recruiting team uses every day. Computer Science at **Mackenzie**, class of 2026.
 
 ### Projects
 
